@@ -241,7 +241,7 @@ export default function ProductListPage({ products, categoryName, categoryId, su
                                         <td>Auf Anfrage</td>
                                         <td>
                                             <Link href={`/pkw-partikelfilter/pkw-austauschfilter/${categoryId}-${categoryName}/${subcategoryId}-${subcategoryName}/${product.product_id}-${createSlug(product.product_name)}`}>
-                                                <button className="btn btn-primary btn-green btn-100">Aktionpreis / Details</button>
+                                                <button className="btn btn-primary btn-green btn-100">Details</button>
                                             </Link>
                                         </td>
                                     </tr>
