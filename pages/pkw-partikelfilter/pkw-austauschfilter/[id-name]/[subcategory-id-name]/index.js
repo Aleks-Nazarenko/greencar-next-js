@@ -212,7 +212,7 @@ export default function ProductListPage({ products, categoryName, categoryId, su
                                     <th>Modell</th>
                                     <th>Hubraum KW/PS</th>
                                     <th>Bauzeit</th>
-                                    <th className={"is-haendler"}>Preis</th>{/* shows "Auf Anfrage" instead of a price; hidden for dealers, who see their price on the product page */}
+                                    <th>Preis</th>
                                     <th></th>
 
                                 </tr>
@@ -238,7 +238,7 @@ export default function ProductListPage({ products, categoryName, categoryId, su
                                         <td>
                                             {product.bauzeit_liste}
                                         </td>
-                                        <td className={"is-haendler"}>Auf Anfrage</td>
+                                        <td>Auf Anfrage</td>
                                         <td>
                                             <Link href={`/pkw-partikelfilter/pkw-austauschfilter/${categoryId}-${categoryName}/${subcategoryId}-${subcategoryName}/${product.product_id}-${createSlug(product.product_name)}`}>
                                                 <button className="btn btn-primary btn-green btn-100">Aktionpreis / Details</button>
